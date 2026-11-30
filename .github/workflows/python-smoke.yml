@@ -1,0 +1,20 @@
+name: Python smoke verification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'python/**'
+      - '.github/workflows/python-smoke.yml'
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r python/requirements.txt
+      - run: python python/epon_full_verification.py --profile quick --skip-robustness --output-dir generated/python_quick
+        env:
+          MPLBACKEND: Agg
+      - run: python tests/check_python_quick.py generated/python_quick
