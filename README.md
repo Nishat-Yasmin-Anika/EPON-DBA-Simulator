@@ -1,4 +1,6 @@
 # Dynamic Bandwidth Allocation in Fixed-Cycle EPON Networks
+[![MATLAB smoke tests](https://github.com/Nishat-Yasmin-Anika/EPON-DBA-Simulator/actions/workflows/matlab-smoke.yml/badge.svg?branch=main)](https://github.com/Nishat-Yasmin-Anika/EPON-DBA-Simulator/actions/workflows/matlab-smoke.yml)
+[![Python smoke verification](https://github.com/Nishat-Yasmin-Anika/EPON-DBA-Simulator/actions/workflows/python-smoke.yml/badge.svg?branch=main)](https://github.com/Nishat-Yasmin-Anika/EPON-DBA-Simulator/actions/workflows/python-smoke.yml)
 
 **Nishat Yasmin Anika**  
 Department of Electronics and Communication Engineering · Khulna University of Engineering & Technology (KUET), Bangladesh
