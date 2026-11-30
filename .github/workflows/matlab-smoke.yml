@@ -1,0 +1,14 @@
+name: MATLAB smoke tests
+on:
+  workflow_dispatch:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: matlab-actions/setup-matlab@v2
+        with:
+          release: R2023a
+      - uses: matlab-actions/run-command@v2
+        with:
+          command: addpath('tests'); run_smoke_tests
