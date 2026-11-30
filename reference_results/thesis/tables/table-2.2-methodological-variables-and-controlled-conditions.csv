@@ -1,0 +1,6 @@
+Category,Elements used in the study,Purpose
+Independent variables,"Traffic case, offered load, DBA method, random seed",Define the comparison cases.
+Dependent variables,"Delay, throughput, utilization, waste, fairness, queue growth, saturation",Measure performance and queue stability.
+Controlled network parameters,"1 OLT, 16 ONUs, 1 Gbps upstream, 2 ms cycle, 5 microsecond guard time",Keep upstream timing and capacity unchanged.
+Controlled traffic parameters,"Fixed packet size, Poisson arrivals, matched traffic matrices",Give comparable methods the same traffic conditions.
+Controlled simulation parameters,"10,000 cycles, 1,000-cycle warm-up, fixed seed list",Keep the observation period and randomization consistent.

@@ -1,0 +1,16 @@
+/results/*
+!/results/README.md
+/results_quick/
+*.mat
+*.asv
+*.autosave
+.DS_Store
+Thumbs.db
+
+/extra_results/
+/generated/
+/py_verification*/
+/python/py_verification*/
+__pycache__/
+*.pyc
+.venv/

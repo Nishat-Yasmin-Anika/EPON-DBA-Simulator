@@ -1,0 +1,6 @@
+Research direction,Cycle model,Traffic focus,Main strength,Limitation for this study
+IPACT and polling,Adaptive/ interleaved,General,Efficient polling and established baseline,Does not isolate fixed-cycle grant sizing
+QoS-aware DBA,Variable,Multiple classes,Service differentiation,Requires class and scheduler assumptions
+Predictive/ learning DBA,Adaptive,Dynamic,Can anticipate demand,Training and model complexity
+Redistribution DBA,Fixed or adaptive,Unequal demand,Uses spare bandwidth,Result depends on redistribution rule
+Present work,Fixed cycle,Symmetric/asymmetric,Clear fixed-cap threshold and controlled comparison,Simplified physical and control-layer model

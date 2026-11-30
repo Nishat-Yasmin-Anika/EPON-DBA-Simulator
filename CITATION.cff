@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the undergraduate thesis and acknowledge the source repository if you use this code."
+title: "Dynamic Bandwidth Allocation in Fixed-Cycle EPON Networks"
+type: software
+authors:
+  - family-names: Anika
+    given-names: Nishat Yasmin
+repository-code: https://github.com/Nishat-Yasmin-Anika/EPON-DBA-Simulator

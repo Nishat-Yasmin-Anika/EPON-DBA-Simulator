@@ -1,0 +1,11 @@
+File,Environment,Responsibility
+params_epon.m,MATLAB,"Defines physical, cycle, traffic, and experiment parameters."
+main_epon.m,MATLAB,"Runs traffic cases, algorithms, loads, and seeds."
+run_epon_simulator.m,MATLAB,"Implements queue evolution, grants, FIFO service, and metrics."
+average_seed_results.m,MATLAB,Combines seed-level results.
+make_result_tables.m,MATLAB,Creates summary and examiner-ready tables.
+config.py,Python,Defines saturation-aware experiment configuration.
+traffic_generator.py,Python,Creates matched traffic matrices.
+grant_engines.py,Python,Implements baseline grant engines.
+simulator.py,Python,Executes fixed-cycle queueing simulation.
+completion_suite.py,Python,"Runs Python verification, validation, and reproducibility checks."

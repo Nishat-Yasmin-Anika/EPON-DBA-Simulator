@@ -1,0 +1,15 @@
+Parameter,Value,Unit,Note
+Number of ONUs,16,nan,Number of ONUs in the EPON upstream model.
+Cycle time,2000,us,Fixed upstream polling cycle.
+Guard time,5,us,Guard interval between upstream ONU windows.
+Available data window,1920,us,T_cycle - N*T_guard.
+Maximum window per ONU,120,us,Equal per-ONU cap for fixed/limited rules.
+Packet time,12.576,us,Packet transmission time used for service calculation.
+Packet size,12576,bits,Packet size used for throughput conversion.
+Round-trip delay,196,us,Fixed propagation delay added to packet delay.
+Total cycles,10000,cycles,Cycles simulated per run.
+Warm-up cycles,1000,cycles,Initial transient interval excluded from metrics.
+Offered load range,[0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9],nan,Offered load values.
+Seeds,[1 2 3 4 5],nan,Independent random seeds.
+Algorithms,"fixed, limited, demand_proportional, excess",nan,Raw code algorithm identifiers.
+Traffic cases,"symmetric, asymmetric",nan,Symmetric and asymmetric traffic cases.

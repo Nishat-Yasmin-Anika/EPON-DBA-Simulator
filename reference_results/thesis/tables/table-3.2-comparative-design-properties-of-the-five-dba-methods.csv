@@ -1,0 +1,6 @@
+Method,Initial grant basis,Can exceed equal share?,Uses spare capacity?,Main design implication
+Fixed Equal Window,Constant 120 microseconds,No,No,"Simple and predictable, but idle equal windows cannot be reassigned."
+Fixed-Cycle Limited,Minimum of report and cap,No,No,Cuts empty reservations but keeps the same per-ONU cap.
+Demand-Proportional,Reported demand,Yes,Yes,Shares the common data window in proportion to reported demand.
+Excess Redistribution,Limited baseline plus unmet demand,Yes,Yes,Moves unused capped capacity toward ONUs with unmet demand.
+Saturation-Aware,Controller-selected grant engine,Depends on selected engine,"Yes, when adaptive engine is selected",Selects a grant engine from recent queue and service conditions.

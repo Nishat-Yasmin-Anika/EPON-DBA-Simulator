@@ -1,0 +1,22 @@
+EPON DBA Python Verification - Sanity Report
+====================================================
+
+N ONUs: 16
+T_cycle_us: 2000.0
+Data time us: 1920.0
+Packet time us: 12.576
+Packet capacity float: 152.6718
+Packet capacity int: 152
+W_max_us: 120.0
+W_max packets: 9
+Delay floor: 2.196 ms
+
+Analytical heavy ONU instability threshold rho ≈ 0.4716
+
+Sanity checks:
+  Negative queue violations: 0
+  Served capacity violations: 0
+  Grant capacity violations: 0
+  Minimum delay cycle seen: 1
+  Delay floor check: PASS
+  Maximum total queue seen: 39530

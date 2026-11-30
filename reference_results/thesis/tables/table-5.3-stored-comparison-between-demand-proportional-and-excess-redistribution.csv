@@ -1,0 +1,13 @@
+Traffic,ρ,Abs diff avg delay (ms),Abs diff throughput (Mbps),Abs diff wasted (µs),Interpretation
+symmetric,0.1,0,0,0,No numerical difference at this load.
+symmetric,0.2,0,0,0,No numerical difference at this load.
+symmetric,0.3,0,0,0,No numerical difference at this load.
+symmetric,0.4,0,0,0,No numerical difference at this load.
+symmetric,0.5,0,0,0,No numerical difference at this load.
+symmetric,0.6,0,0,0,No numerical difference at this load.
+symmetric,0.7,0,0,0.0017,Only a trace-level difference in wasted time.
+symmetric,0.8,0.0005,0.0008,0.3527,"Very small differences in delay, throughput, and waste."
+symmetric,0.9,0.0322,0.0022,14.9671,Small delay difference; wasted scheduled time differs more.
+asymmetric,0.1,0,0,0,No numerical difference at this load.
+asymmetric,0.2,0,0,0,No numerical difference at this load.
+asymmetric,0.3,0,0,0,No numerical difference at this load.

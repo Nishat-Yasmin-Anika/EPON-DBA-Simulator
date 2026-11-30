@@ -1,0 +1,24 @@
+number,caption,filename,docx_part
+2.1,Figure 2.1: Workflow used for the EPON simulation and verification,figure-2.1-workflow-used-for-the-epon-simulation-and-verification.png,/word/media/image2.png
+5.1,Figure 5.1: Symmetric-traffic mean packet delay with 95% confidence intervals,figure-5.1-symmetric-traffic-mean-packet-delay-with-95-confidence-intervals.png,/word/media/image3.png
+5.2,Figure 5.2: Actual upstream utilization under symmetric traffic,figure-5.2-actual-upstream-utilization-under-symmetric-traffic.png,/word/media/image4.png
+5.3,Figure 5.3: Wasted scheduled bandwidth under symmetric traffic,figure-5.3-wasted-scheduled-bandwidth-under-symmetric-traffic.png,/word/media/image5.png
+5.4,Figure 5.4: Demand-normalized Jain fairness under symmetric traffic,figure-5.4-demand-normalized-jain-fairness-under-symmetric-traffic.png,/word/media/image6.png
+5.5,Figure 5.5: Packet-delay CDF at symmetric rho = 0.9,figure-5.5-packet-delay-cdf-at-symmetric-rho-0-9.png,/word/media/image7.png
+5.6,Figure 5.6: Mean delay of the five methods under asymmetric traffic,figure-5.6-mean-delay-of-the-five-methods-under-asymmetric-traffic.png,/word/media/image8.png
+5.7,Figure 5.7: Queue-growth slope under asymmetric traffic,figure-5.7-queue-growth-slope-under-asymmetric-traffic.png,/word/media/image9.png
+5.8,Figure 5.8: Queue evolution below the analytical threshold at rho = 0.4,figure-5.8-queue-evolution-below-the-analytical-threshold-at-rho-0-4.png,/word/media/image10.png
+5.9,Figure 5.9: Queue evolution above the analytical threshold at rho = 0.5,figure-5.9-queue-evolution-above-the-analytical-threshold-at-rho-0-5.png,/word/media/image11.png
+5.10,Figure 5.10: Representative heavy-ONU queue trace at asymmetric rho = 0.5,figure-5.10-representative-heavy-onu-queue-trace-at-asymmetric-rho-0-5.png,/word/media/image12.png
+5.11,Figure 5.11: Per-ONU mean delay for Fixed allocation at asymmetric rho = 0.5,figure-5.11-per-onu-mean-delay-for-fixed-allocation-at-asymmetric-rho-0-5.png,/word/media/image13.png
+5.12,Figure 5.12: Per-ONU mean delay for Excess Redistribution at asymmetric rho = 0.5,figure-5.12-per-onu-mean-delay-for-excess-redistribution-at-asymmetric-rho-0-5.png,/word/media/image14.png
+5.13,"Figure 5.13: Heavy, medium, and light group delay for Fixed allocation at rho = 0.9",figure-5.13-heavy-medium-and-light-group-delay-for-fixed-allocation-at-rho-0-9.png,/word/media/image15.png
+5.14,"Figure 5.14: Heavy, medium, and light group delay for Excess Redistribution at rho = 0.9",figure-5.14-heavy-medium-and-light-group-delay-for-excess-redistribution-at-rho-0-9.png,/word/media/image16.png
+5.15,Figure 5.15: Packet-delay CDF at asymmetric rho = 0.5,figure-5.15-packet-delay-cdf-at-asymmetric-rho-0-5.png,/word/media/image17.png
+5.16,Figure 5.16: Packet-delay CDF at asymmetric rho = 0.9,figure-5.16-packet-delay-cdf-at-asymmetric-rho-0-9.png,/word/media/image18.png
+5.17,Figure 5.17: Throughput with confidence intervals under asymmetric traffic,figure-5.17-throughput-with-confidence-intervals-under-asymmetric-traffic.png,/word/media/image19.png
+5.18,Figure 5.18: Actual utilization under asymmetric traffic,figure-5.18-actual-utilization-under-asymmetric-traffic.png,/word/media/image20.png
+5.19,Figure 5.19: Wasted scheduled bandwidth under asymmetric traffic,figure-5.19-wasted-scheduled-bandwidth-under-asymmetric-traffic.png,/word/media/image21.png
+5.20,Figure 5.20: Selected-policy occupancy of the saturation-aware controller,figure-5.20-selected-policy-occupancy-of-the-saturation-aware-controller.png,/word/media/image22.png
+5.21,Figure 5.21: Policy-switch count of the saturation-aware controller,figure-5.21-policy-switch-count-of-the-saturation-aware-controller.png,/word/media/image23.png
+5.22,Figure 5.22: Saturation classification matrix under asymmetric traffic,figure-5.22-saturation-classification-matrix-under-asymmetric-traffic.png,/word/media/image24.png

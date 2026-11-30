@@ -1,0 +1,5 @@
+ρ,Comparison label,Avg. delay reduction Pct,P95 Delay reduction Pct,Throughput increase Pct,Avg. queue reduction Pct
+0.5,Fixed-Cycle Demand-Proportional,99.2929,99.7926,2.9971,99.3739
+0.5,Excess Bandwidth Redistribution,99.2929,99.7926,2.9971,99.3739
+0.9,Fixed-Cycle Demand-Proportional,99.8752,99.9736,31.2059,99.9209
+0.9,Excess Bandwidth Redistribution,99.8763,99.9736,31.2060,99.9216

@@ -1,0 +1,8 @@
+Design element,Configured levels,Count or value
+Traffic cases,Symmetric and asymmetric,2
+Offered loads,0.1 to 0.9 in steps of 0.1,9
+Primary MATLAB grant rules,"Fixed, Limited, Demand-Proportional, Excess Redistribution",4
+Random seeds,"1, 2, 3, 4, and 5",5
+Primary MATLAB individual runs,Total,"10,000"
+Python conventional-method verification runs,2 traffic cases × 9 loads × 4 algorithms × 5 seeds,360
+Five-method summary combinations,2 traffic cases × 9 loads × 5 methods,90
