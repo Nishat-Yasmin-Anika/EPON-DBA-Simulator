@@ -1,0 +1,9 @@
+Run Length Cycles,Algorithm,Rho,Mean Delay (ms),Final Queue Packets,Queue Slope Packets Per Cycle,Growth Ratio,Saturated
+10000,Limited,0.4,2.4094,66.4000,0.0000,1.0017,No
+10000,Limited,0.5,312.65,22281.00,2.2261,2.3773,Yes
+10000,Saturation aware,0.5,2.1960,78.6000,0.0000,1.0004,No
+10000,Saturation aware,0.9,2.2207,133.00,0.0000,1.0005,No
+20000,Limited,0.4,2.4094,64.8000,-0.0000,0.9987,No
+20000,Limited,0.5,591.51,43934.40,2.1884,2.6172,Yes
+20000,Saturation aware,0.5,2.1960,78.0000,-0.0000,0.9989,No
+20000,Saturation aware,0.9,2.2208,140.80,-0.0000,0.9994,No
