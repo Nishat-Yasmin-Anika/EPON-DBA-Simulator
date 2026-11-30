@@ -1,0 +1,8 @@
+Attribute,Addressed,Evidence from this thesis
+P1: Depth of knowledge,Yes,"Uses EPON/MPCP concepts together with queueing, traffic, utilization, fairness, and stability analysis."
+P2: Conflicting requirements,Yes,"Requires trade-offs among delay, fairness, utilization, waste, stability, simplicity, and controller switching."
+P3: Depth of analysis,Yes,"Uses an analytical threshold together with seed-based simulation, delay tails, and queue-growth measures."
+P4: Familiarity of issues,Yes,"DBA is established, but the asymmetric service-cap failure requires case-specific analysis."
+P5: Applicable standards,Partly,"MPCP guides the timing model, while grant sizing remains an implementation choice."
+P6: Stakeholder involvement,Indirect,"Operator and subscriber interests are considered indirectly through efficiency, fairness, and predictability."
+P7: Interdependence,Yes,"Traffic, delayed reports, grant caps, cycle capacity, and queue evolution affect one another."

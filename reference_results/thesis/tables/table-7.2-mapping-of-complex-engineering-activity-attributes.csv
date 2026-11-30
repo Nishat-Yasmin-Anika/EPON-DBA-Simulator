@@ -1,0 +1,7 @@
+Attribute,Addressed,Evidence from this thesis
+A1: Diverse resources,Yes,"Uses MATLAB, Python, CSV/MAT files, plotting, statistical processing, and technical literature."
+A2: Significant analysis,Yes,"Uses persistent FIFO queues, previous-cycle reports, cycle-capacity checks, and controller state classification."
+A3: Creative use of knowledge,Yes,The study combines the heavy-ONU stability limit with a queue-based policy selection method.
+A4: Multiple disciplines,Yes,"Combines communication engineering, probability, queueing, programming, and statistics."
+A5: Unfamiliar context,Yes,Examines DBA behaviour under non-uniform traffic using finite-run delay and queue-growth evidence.
+A6: Beyond routine codes,Yes,"Existing MPCP concepts were adapted with new grant rules, controller logic, and verification scripts."
